@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1768468949557",
+    "firstName": "saketh",
+    "lastName": "rapaka",
+    "mobile": "+919999999999",
+    "isRegistered": true,
+    "isVerified": true,
+    "password": "$2a$10$V1f3VTTR3u/OjsVYKZWA1eywsObzJKtLghtZee2uLGCbxKwRwpqM."
+  },
+  {
+    "id": "1768482850052",
+    "firstName": "saketh",
+    "lastName": "rapaka",
+    "mobile": "1234567890",
+    "isRegistered": true,
+    "isVerified": true,
+    "password": "$2a$10$SHwerYx/dwaf17XwhcWI3e5AHfcqD.nLRZVbLr6CCrh8zLRpvBoWy"
+  },
+  {
+    "id": "1768483998059",
+    "firstName": "saketh",
+    "lastName": "rapaka",
+    "mobile": "8919675702",
+    "isRegistered": true,
+    "isVerified": true,
+    "password": "$2a$10$idvRCaBNss.FLgILEKHRR.LOuJWvyb6SrFR.STaiqvs0kSPRlZDqe"
+  }
+]

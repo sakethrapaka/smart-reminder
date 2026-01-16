@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1768470777711uh1bcpmuu",
+    "userId": "1768468949557",
+    "title": "grocerys",
+    "notes": "dal,oil",
+    "date": "2026-01-16",
+    "time": "16:23",
+    "notify": true,
+    "list": "Reminders",
+    "priority": "none",
+    "isCompleted": false,
+    "createdAt": "2026-01-15T09:52:57.711Z"
+  },
+  {
+    "id": "176847140670540oxf7w9z",
+    "userId": "1768468949557",
+    "title": "meeting",
+    "notes": "at 7 pm",
+    "date": "2026-01-16",
+    "time": "16:34",
+    "notify": false,
+    "list": "Work",
+    "priority": "none",
+    "isCompleted": false,
+    "createdAt": "2026-01-15T10:03:26.705Z"
+  },
+  {
+    "id": "17684840289255xpaxxtx4",
+    "userId": "1768483998059",
+    "title": "New Reminder",
+    "notes": "",
+    "date": null,
+    "time": null,
+    "notify": false,
+    "list": "Reminders",
+    "priority": "none",
+    "isCompleted": false,
+    "createdAt": "2026-01-15T13:33:48.925Z"
+  },
+  {
+    "id": "1768484032311zx3vrsu2d",
+    "userId": "1768483998059",
+    "title": "New Reminder",
+    "notes": "",
+    "date": null,
+    "time": null,
+    "notify": false,
+    "list": "Reminders",
+    "priority": "none",
+    "isCompleted": false,
+    "createdAt": "2026-01-15T13:33:52.311Z"
+  },
+  {
+    "id": "1768484033157hvv7ahqjn",
+    "userId": "1768483998059",
+    "title": "New Reminder",
+    "notes": "",
+    "date": null,
+    "time": null,
+    "notify": false,
+    "list": "Reminders",
+    "priority": "none",
+    "isCompleted": false,
+    "createdAt": "2026-01-15T13:33:53.158Z"
+  },
+  {
+    "id": "1768484037691rkkzcx65d",
+    "userId": "1768483998059",
+    "title": "grocerys",
+    "notes": "dal,oil",
+    "date": "2026-01-15",
+    "time": "20:04",
+    "notify": true,
+    "list": "Reminders",
+    "priority": "none",
+    "isCompleted": false,
+    "createdAt": "2026-01-15T13:33:57.691Z"
+  }
+]
